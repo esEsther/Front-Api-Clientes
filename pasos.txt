@@ -1,0 +1,24 @@
+1. hacemos estructura de carpetas
+2. iniciamos el proyecto
+3. hacemos las instalaciones: ejs, express, colors, dotenv, cookies
+4. crear el app.js en src
+5. repo github
+6. crear los scripts en el app
+7. nos creamos la rama develop.
+8. desplegamos en render en la rama develop, hay errores en render que en local no van a surgir y tenemos que ir compobándolos.
+	por ej nos pueden dar problemas las cors
+9.Trabajar de fuera para dentro, toda la cofig del servidor
+10. app.use  hacemos la ruta del admin y la del servidor
+11. creamos rutas. hago que las cosas funciones y profundizamos. Servidor basiquisimo con un res.sen "estoy en el admin", etc
+	si funcionan, me lo llevo a los controladores,
+12. hacemos las vistas, y los llamamos en los controladores, hago un render básico y si me fuciona ese render luego empiezo a 
+	llamar a las apis
+
+Hay que hacer despliegue en render para el back y otro para el front
+realmente haríamos 4 despligues: rama develop  para servidor, rama develop para cliente
+				rama main  para servidor, rama main para cliente
+				(se haría otros dos depligues en la rama stellin (o como se escriba) pero no lo vamos a hacer)
+
+
+el profe recomienda empezar por el login
+
